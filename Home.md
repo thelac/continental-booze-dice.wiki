@@ -2,9 +2,10 @@ Welcome to the Continental Booze Dice wiki!
 
 [Liar's Dice](https://en.wikipedia.org/wiki/Liar%27s_dice) with stakes
 
-## Rules
+## Rules beyond simple Liar's Dice
+* Players can start with more than 5 die
 * One drink to buy back a die
-* Sips for delta
+* Sips for delta on missed call
 * If you win exact, everyone else drinks
 * Sharing drinks is allowed (Continental Rules - see alternative Chattanooga Hooch Dice Rules)
 * People who are out can contribute drinks
