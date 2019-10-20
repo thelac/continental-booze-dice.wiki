@@ -16,4 +16,4 @@ Welcome to the Continental Booze Dice wiki!
 
 ## Alternative Rules
 ### Chattanooga Hooch Dice
-* 
+* Drinks cannot be shared
