@@ -14,6 +14,7 @@ Welcome to the Continental Booze Dice wiki!
 * If all dice are the same (counting wilds) everyone drinks
 * Third party buybacks are single opt-in
 * Someone who's out can take a shot and roll a die at any time before a turn resolves [to be ratified]
+* First person to surrender a die takes two shots
 
 ## Alternative Rules
 ### Chattanooga Hooch Dice
